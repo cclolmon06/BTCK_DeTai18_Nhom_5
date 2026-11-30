@@ -1,0 +1,6 @@
+﻿,shipping_cost,scheduled_days,actual_days,delay_days,is_late
+shipping_cost,1.0,0.006,0.002,-0.004,-0.004
+scheduled_days,0.006,1.0,0.516,-0.36,-0.369
+actual_days,0.002,0.516,1.0,0.613,0.401
+delay_days,-0.004,-0.36,0.613,1.0,0.778
+is_late,-0.004,-0.369,0.401,0.778,1.0

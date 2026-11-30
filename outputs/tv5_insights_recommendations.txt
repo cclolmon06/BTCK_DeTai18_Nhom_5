@@ -1,0 +1,11 @@
+=== [TV5] TỔNG HỢP INSIGHTS & ĐỀ XUẤT CẢI THIỆN DỰA TRÊN SỐ LIỆU ===
+1. Toàn hệ thống (180,519 đơn): Tỷ lệ giao trễ 54.83%, thời gian giao TB 3.50 ngày.
+2. Phương thức giao: First Class trễ cao nhất (95.32%), Standard Class ổn định nhất (38.07%).
+3. Khu vực: Central Africa trễ cao nhất (57.96%), Canada thấp nhất (48.80%).
+4. Thời điểm: Cao điểm giao trễ rơi vào Tháng 8 (55.79%).
+5. Nguyên nhân gốc rễ: scheduled_days tương quan nghịch (r = -0.369) -> cam kết thời gian quá ngắn gây vỡ SLA.
+
+ĐỀ XUẤT CẢI THIỆN:
+- Điều chỉnh tăng SLA (scheduled_days) cho gói First Class khớp thời gian thực tế (2.00 ngày).
+- Khuyến khích chuyển đơn không gấp sang Standard Class (chỉ trễ 38.07%).
+- Tối ưu đối tác chặng cuối tại Central Africa và các vùng có lượng đơn lớn như Western Europe.
